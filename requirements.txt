@@ -1,7 +1,7 @@
 requests
 python-dotenv
 schedule
-fastapi
+fastapi==0.115.6
 pydantic>=2
 cryptography
 Pillow
@@ -12,6 +12,7 @@ python-multipart
 tzdata
 uvicorn[standard]
 pytest
+httpx
 anthropic
 openai
 SQLAlchemy>=2.0
